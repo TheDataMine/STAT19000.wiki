@@ -1,4 +1,4 @@
-# Assignment Submission Guidelines
+# Submission Guidelines
 
 ## Basic Requirements
 **1. Code:**

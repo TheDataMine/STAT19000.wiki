@@ -10,7 +10,7 @@ Before making a regrade request, make sure to look at your grader's feedback fir
     - Provide a descriptive title like `STAT190 Project 00`
     - Provide some justification for your regrade request
 5. In the right side panel:
-    - Click on `Assignees` and select your grader
+    - Click on `Assignees` and select your grader. If you do not know who your grader is, select `timparktimpark`.
     - Click on `Projects` and select `Regrades`
     - **DO NOT SKIP THESE STEPS! We will not be able to see your request otherwise.**
 

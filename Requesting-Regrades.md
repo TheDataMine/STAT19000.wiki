@@ -11,7 +11,6 @@ Before making a regrade request, make sure to look at your grader's feedback fir
     - Provide some justification for your regrade request
 5. In the right side panel:
     - Click on `Assignees` and select your grader. If you do not know who your grader is, select `timparktimpark`.
-    - Click on `Projects` and select `Regrades`
     - **DO NOT SKIP THESE STEPS! We will not be able to see your request otherwise.**
 
 To complete your regrade request, press the green `Submit new issue` button at the bottom of the page.
